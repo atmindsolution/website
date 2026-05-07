@@ -221,6 +221,34 @@ ul { list-style: none; }
 .logo strong { font-weight: 700; color: var(--cyan); }
 .logo-icon { display: flex; align-items: center; }
 
+.logo-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -.01em;
+}
+.logo-brace {
+  color: var(--cyan);
+  font-weight: 400;
+}
+.logo-sub {
+  font-size: .65rem;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: lowercase;
+  color: rgba(255,255,255,.4);
+  display: block;
+  line-height: 1;
+  margin-top: -2px;
+}
+
+.logo {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
